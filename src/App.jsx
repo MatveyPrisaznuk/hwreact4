@@ -18,11 +18,9 @@ class App extends Component {
     }));
   };
 
-   render() {
+  render() {
     const { tasks } = this.state;
-   return (
-    <TaskList data={tasks}/>
-   )
+    return <TaskList data={tasks} deleteTask={this.deleteTask} />;
   }
 }
 
